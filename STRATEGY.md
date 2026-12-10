@@ -30,3 +30,7 @@ exact expected length), writes it as UTF-8 to MAKEFUN_OUTPUT_DIR/entry.txt
 with paths resolved from import.meta.url, then reads the file back and
 fails loudly if what landed on disk differs. Node-only APIs, no
 dependencies, nothing read from outside the repository.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 504 characters, within the 1-700 gate.
